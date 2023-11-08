@@ -1,0 +1,5 @@
+The project [origin](https://github.com/HadiaAmahli/CNP9-NSP10_14-Frags/wiki/Origins-of-this-Project)arose from Jo [Jo Newmann](https://www.cmd.ox.ac.uk/team/joseph-newman) hits when he found the fragments (see below) bind to the protein pair SARS Nsp10/14 which has a methyltransferase and a nuclease, and the fragment he found showed binding affinity to both parts.
+We beleive that targeting NSP10, and consequently NSP14, offers a unique and selective method to stop SARS-CoV-2 replication because NSP10 is not present in host cells.1 Targeting NSP10 and NSP14, has been discovered promising, potent inhibitors.
+A MPharm student [Sharifah Nur Sabrina Binti Syed Azlan](https://github.com/Sharifahsabrina) is working on this project under my supervision and [Prof. Mat Todd](https://github.com/mattodd). 
+Refereces: 
+1- Kozielski. F., Sele. C., Talibov. V. O., Lou. J., Dong. D., Wang. Q., Shi. X., Nyblom. M., Rogstam. A., Krojer. T., Fisher. Z., Knecht. W., Identification of fragments binding to SARS-CoV-2 nsp10 reveals ligand-binding sites in conserved interfaces between nsp10 and nsp14/nsp16, RSC Chemical Biology, 2022, 3, 44-55
