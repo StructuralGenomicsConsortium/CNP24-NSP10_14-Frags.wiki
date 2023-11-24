@@ -15,12 +15,10 @@
 
 [[What is Known]]
 
-[[Biological Data Not Yet Incorporated into this Wiki]]
+[[The goal of our project]]
 
-### Synthetic Chemistry
-[[Synthetic Chemistry Overview]]
+[[Selected fragments by Fraglysis and Binding interactions ]]
 
-[[Surrounding Chemical Space]]
 
 [[Desirable Compounds Not Yet Synthesised]]
 
