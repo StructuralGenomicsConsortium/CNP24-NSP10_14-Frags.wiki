@@ -8,7 +8,7 @@
 
 [[CNP9-NSP10-14]]
 
-[[Protein Production]]
+[[Fraglysis]]
 
 
 ### Structure-Activity Relationships
