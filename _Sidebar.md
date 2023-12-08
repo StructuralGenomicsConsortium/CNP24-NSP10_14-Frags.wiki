@@ -15,8 +15,6 @@
 
 [[What is Known]]
 
-[[The goal of our project]]
-
 [[Selected fragments by Fraglysis and Binding interactions ]]
 
 
