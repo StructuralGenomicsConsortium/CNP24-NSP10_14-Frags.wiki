@@ -13,8 +13,8 @@ REFERENCES:
 4.	https://doi.org/10.1016/j.cell.2020.02.058
 5.	https://doi.org/10.1039/D2MD00149G
 6.	https://doi.org/10.1042/bcj20210198
-7.	Ma, Y., Wu, L., Shaw, N., Gao, Y., Wang, J., Sun, Y., Lou, Z., Yan, L., Zhang, R., & Rao, Z. Structural basis and functional analysis of the SARS coronavirus nsp14-nsp10 complex, Proceedings of the National Academy of Sciences of the United States of America, 2015, 30, 9436–9441.
-8.	Kozielski. F., Sele. C., Talibov. V. O., Lou. J., Dong. D., Wang. Q., Shi. X., Nyblom. M., Rogstam. A., Krojer. T., Fisher. Z., Knecht. W., Identification of fragments binding to SARS-CoV-2 nsp10 reveals ligand-binding sites in conserved interfaces between nsp10 and nsp14/nsp16, RSC Chemical Biology, 2022, 3, 44-55
-9.	Saramago. M., Bárria. C., Costa. V. G., Souza. C. S, Viegas. S. C., Domingues. S., Lousa. D., Soares. C. M., Arraiano. C. M., Matos. R. G., New targets for drug design: importance of nsp14/nsp10 complex formation for the 3’-5’ exoribonucleolytic activity on SARS-CoV-2, The Febs Journal, 2021, 17, 5130-5147
-10.	Decroly. E., Imbert. I., Coutard. B., Bouvet. M., Selisko. B., Alvarez. K., Gorbalenya. A. E., Snijder. E. J., Canard. B., Coronavirus nonstructural protein 16 is a cap-0 binding enzyme possessing (nucleoside-2’O)-methyltransferase activity, J Virol, 2008, 82, 8071− 8084. 
-11.	Bouvet, M., Lugari, A., Posthuma, C. C., Zevenhoven, J. C., Bernard, S., Betzi, S., Imbert, I., Canard, B., Guillemot, J. C., Lécine, P., Pfefferle, S., Drosten, C., Snijder, E. J., Decroly, E., & Morelli, X., Coronavirus Nsp10, a critical co-factor for activation of multiple replicative enzymes, The Journal of biological chemistry, 2014, 37, 25783–25796.
+7.	https://doi.org/10.1073/pnas.1508686112
+8.	https://doi.org/10.1039/D1CB00135C
+9.	https://doi.org/10.1111/febs.15815
+10.	https://doi.org/10.1128%2FJVI.00407-08
+11.	https://doi.org/10.1074%2Fjbc.M114.577353
