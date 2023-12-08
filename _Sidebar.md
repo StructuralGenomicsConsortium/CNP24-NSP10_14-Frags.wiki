@@ -8,7 +8,7 @@
 
 [[CNP9-NSP10-14]]
 
-[[Fraglysis]]
+[[Fragalysis]]
 
 
 ### Structure-Activity Relationships
