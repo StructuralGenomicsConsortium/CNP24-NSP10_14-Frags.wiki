@@ -3,7 +3,7 @@ A MPharm student [Sharifah Nur Sabrina Binti Syed Azlan](https://github.com/Shar
 
 Our objective is to identify a fragment capable of strongly binding and inhibiting the action of NSP10/NSP14 protein. We have chosen to analyse 18 fragments currently available on Fragalysis, a software designed for the three-dimensional structure analysis of various molecules. Our specific focus lies in investigating fragments that bind to the interface between NSP14 and NSP10. Currently, approximately 18 fragments are listed on Fragalysis, demonstrating binding interactions at the interface site. Our plan involves analysing these fragments, categorizing them into similar functional groups, and identifying overlapping areas. This process will enable us to design new high-molecular-weight molecules with enhanced binding affinity to the protein.
 
-AIMS 
+AIMS :
 * What is the impact of the NSP10/ NSP14 protein on the virus
 * Examine the new fragment data and interaction of the protein with the fragments 
 * Design new high molecular weight molecules
