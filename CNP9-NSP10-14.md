@@ -7,15 +7,14 @@ Non-structural protein 10 (nsp10) is a pivotal player in the SARS-CoV-2 viral re
 
 REFERENCES: 
 
-1.	Hu. B., Guo.H., Zhou. P., Shi. Z. L., Characteristics of SARS-CoV-2 and COVID-19, Nat Rev Microbiol, 2021, 19, 141–154
-2.	Yue. W. M., Rong. Z., Juan. G. L., Fei. G. X., Ping. W. D., Min. C. J., SARS-CoV-2: Structure, Biology, and Structure-Based Therapeutics Development, Frontiers in Cellular and Infection Microbiology, 2020, 10, 1-14     
-3.	Štefek. M., Chalupská. D., Chalupský. K., Zgarbová. M., Dvořáková. A., Krafčíková. P., Li. A. S. M., Šála. M., Dejmek. M., Otava. T., Chaloupecká. E., Kozák. J., Kozic. J., Vedadi. M., Weber. J., Kaiserová. H. M., Nencka. R., Rational Design of Highly Potent SARS-CoV-2 nsp14 Methyltransferase Inhibitors, ACS Omega, 2023, 8, 27410-27418
-4.	Walls. A. C., Park. Y. J., Tortorici. M. A., Walls. A., McGuire. A. T., Veesler. D., Structure, Function, and Antigenicity of the SARS-CoV-2 Spike Glycoprotein, cell press, 2020, 2, 281–292
-5.	Hassan. H., Chiavaralli. J., Hassan. A., Bedda. L., Krischuns. T., Chen. Y. K., Li. A. S. M., Delpal. A., Decroly. E., Vedadi. M., Naffakh. N., Agou. F., Mallart. S., Arafa. R. K, Arimondo. P. B., Design and synthesis of naturally-inspired SARS-CoV-2 inhibitors, RSC Med Chem, 2023, 14, 507-519.
-6.	Canal. B., McClure. A. W., Curran. J. F, Wu. M., Ulferts. R., Weissmann. F., Zeng. J., Bertolin. A. P., Milligan. J. C., Basu. S., Drury. L. S., Deegan. T. D., Fujisawa. R., Roberts. E. L., Basier. C., Labib. K., Beale. R., Howell. R., Diffley. J. F. X., Identifying SARS-CoV-2 antiviral compounds by screening for small molecule inhibitors of nsp14/nsp10 exoribonuclease, Biochem J, 2021, 13, 2445–2464.
+1.	https://doi.org/10.1038/s41579-020-00459-7
+2.	https://doi.org/10.3389/fcimb.2020.587269 
+3.	https://doi.org/10.1021/acsomega.3c02815
+4.	https://doi.org/10.1016/j.cell.2020.02.058
+5.	https://doi.org/10.1039/D2MD00149G
+6.	https://doi.org/10.1042/bcj20210198
 7.	Ma, Y., Wu, L., Shaw, N., Gao, Y., Wang, J., Sun, Y., Lou, Z., Yan, L., Zhang, R., & Rao, Z. Structural basis and functional analysis of the SARS coronavirus nsp14-nsp10 complex, Proceedings of the National Academy of Sciences of the United States of America, 2015, 30, 9436–9441.
 8.	Kozielski. F., Sele. C., Talibov. V. O., Lou. J., Dong. D., Wang. Q., Shi. X., Nyblom. M., Rogstam. A., Krojer. T., Fisher. Z., Knecht. W., Identification of fragments binding to SARS-CoV-2 nsp10 reveals ligand-binding sites in conserved interfaces between nsp10 and nsp14/nsp16, RSC Chemical Biology, 2022, 3, 44-55
 9.	Saramago. M., Bárria. C., Costa. V. G., Souza. C. S, Viegas. S. C., Domingues. S., Lousa. D., Soares. C. M., Arraiano. C. M., Matos. R. G., New targets for drug design: importance of nsp14/nsp10 complex formation for the 3’-5’ exoribonucleolytic activity on SARS-CoV-2, The Febs Journal, 2021, 17, 5130-5147
 10.	Decroly. E., Imbert. I., Coutard. B., Bouvet. M., Selisko. B., Alvarez. K., Gorbalenya. A. E., Snijder. E. J., Canard. B., Coronavirus nonstructural protein 16 is a cap-0 binding enzyme possessing (nucleoside-2’O)-methyltransferase activity, J Virol, 2008, 82, 8071− 8084. 
 11.	Bouvet, M., Lugari, A., Posthuma, C. C., Zevenhoven, J. C., Bernard, S., Betzi, S., Imbert, I., Canard, B., Guillemot, J. C., Lécine, P., Pfefferle, S., Drosten, C., Snijder, E. J., Decroly, E., & Morelli, X., Coronavirus Nsp10, a critical co-factor for activation of multiple replicative enzymes, The Journal of biological chemistry, 2014, 37, 25783–25796.
-
