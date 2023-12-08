@@ -3,4 +3,4 @@ We beleive that targeting NSP10, and consequently NSP14, offers a unique and sel
 A MPharm student [Sharifah Nur Sabrina Binti Syed Azlan](https://github.com/Sharifahsabrina) is working on this project under my supervision and [Prof. Mat Todd](https://github.com/mattodd). 
 
 Refereces: 
-1- Kozielski. F., Sele. C., Talibov. V. O., Lou. J., Dong. D., Wang. Q., Shi. X., Nyblom. M., Rogstam. A., Krojer. T., Fisher. Z., Knecht. W., Identification of fragments binding to SARS-CoV-2 nsp10 reveals ligand-binding sites in conserved interfaces between nsp10 and nsp14/nsp16, RSC Chemical Biology, 2022, 3, 44-55
+1- https://doi.org/10.1039/D1CB00135C
