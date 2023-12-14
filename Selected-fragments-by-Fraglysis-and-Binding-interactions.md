@@ -15,3 +15,7 @@ In this project, our specific focus lies in investigating fragments that bind to
 ![F15](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/3604405f-c339-4bfc-8b10-fd5530687ea0)
 ![F16-17](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/4a6cbb41-ba63-4aca-b2e5-fecd3a7e67d4)
 ![F18](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/0fb95739-8492-4428-a4cc-187142a6c406)
+
+![Screenshot 2023-12-14 at 11 46 04 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/e20dd5a6-698c-4b2c-88ca-8e1df96ed4ff)
+![Screenshot 2023-12-14 at 11 46 18 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/e9060f04-8f61-4767-9bd1-fa3556f80672)
+
