@@ -2,9 +2,9 @@
 
 [[Rules of Participation]]
 
-[[The Story So Far]]
-
 [[Origins of this Project]]
+
+[[The Story So Far]]
 
 [[CNP9-NSP10-14]]
 
