@@ -18,7 +18,7 @@
 [[Selected fragments by Fraglysis and Binding interactions ]]
 
 
-[[Desirable Compounds Not Yet Synthesised]]
+[[Desirable Compounds Not Yet Synthesised based on overlapping fragments]]
 
 ### Sources of Data
 
