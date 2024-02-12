@@ -1,4 +1,4 @@
-The project started from a fragment screen by Joe Newman (Oxford) vs Nsp10/14 which discovered some fragments bound at the interface between the proteins. This site, and idea, has been looked at previously (e.g. [here](https://pubs.rsc.org/en/content/articlelanding/2022/cb/d1cb00135c)).
+The project started from a fragment screening that carried out by Joe Newman (Oxford) vs Nsp10/14 which discovered some fragments bound at the interface between the proteins. This site, and idea, has been looked at previously (e.g. [here](https://pubs.rsc.org/en/content/articlelanding/2022/cb/d1cb00135c)).
 
 ![Fragments found by Jo Newmann](https://github.com/HadiaAmahli/CNP9-NSP10_14-Frags/assets/133207721/2a2bf4a8-e9d5-4db0-8b17-b7ea8d523f00)
 
