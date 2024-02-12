@@ -1,6 +1,11 @@
 In this project, our specific focus lies in investigating fragments that bind to the interface between NSP14 and NSP10. Currently, approximately 
 **18 fragments** are listed on Fraglysis, demonstrating binding at the interface site. Our plan involves analysing these fragments, categorizing them into similar functional groups, and identifying overlapping areas. This process will enable us to design new high-molecular-weight molecules with enhanced binding affinity to the protein.
 
+The images below show clusters of the 18 fragments bound to the NSP14 protein. These clusters exhibit binding at various sites within the
+NSP14/NSP10 interface. Four distinct clusters were formed due to the overlapping between specific fragments. In Cluster A, overlapping occurs between fragments 2 and 14. Cluster B highlights the overlapping areas between fragments 4, 9, and 17. Cluster C has the largest pocket with significant overlapping, involving fragments 3, 8, 10, 11, 12, 15, and 16. Cluster D illustrates the overlapping between fragments 1 and 6. Notably, fragments 5 and 7 do not exhibit any overlapping with other fragments. Consequently, fragments 5 and 7 will not be considered in the merging of fragments for the design of the new molecule.
+![Screenshot 2024-02-12 at 8 07 46 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/0ccab05d-088c-4768-8e72-1a6f7ae75f46)
+![Screenshot 2024-02-12 at 8 09 34 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/dd1a809a-5fe9-4af2-958c-4d880f7fbec4)
+
 ![Screenshot 2023-12-14 at 11 46 04 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/e20dd5a6-698c-4b2c-88ca-8e1df96ed4ff)
 ![Screenshot 2023-12-14 at 11 46 18 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/e9060f04-8f61-4767-9bd1-fa3556f80672)
 ![Screenshot 2023-12-14 at 11 49 35 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/2bb6b6aa-eb93-46db-9bb3-db57a01a9246)
@@ -16,9 +21,3 @@ In this project, our specific focus lies in investigating fragments that bind to
 ![Screenshot 2023-12-14 at 11 52 24 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/e48b0588-5e55-4115-9ccd-7c8b7f728977)
 ![Screenshot 2023-12-14 at 11 52 37 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/2ee09195-9198-4a17-a24c-455b091db282)
 ![Screenshot 2023-12-14 at 11 52 51 AM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/4c8d5975-c9b2-4791-992f-2fc2120f773d)
-
-
-The images below show clusters of the 18 fragments bound to the NSP14 protein. These clusters exhibit binding at various sites within the
-NSP14/NSP10 interface. Four distinct clusters were formed due to the overlapping between specific fragments. In Cluster A, overlapping occurs between fragments 2 and 14. Cluster B highlights the overlapping areas between fragments 4, 9, and 17. Cluster C has the largest pocket with significant overlapping, involving fragments 3, 8, 10, 11, 12, 15, and 16. Cluster D illustrates the overlapping between fragments 1 and 6. Notably, fragments 5 and 7 do not exhibit any overlapping with other fragments. Consequently, fragments 5 and 7 will not be considered in the merging of fragments for the design of the new molecule.
-![Screenshot 2024-02-12 at 8 07 46 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/0ccab05d-088c-4768-8e72-1a6f7ae75f46)
-![Screenshot 2024-02-12 at 8 09 34 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/dd1a809a-5fe9-4af2-958c-4d880f7fbec4)
