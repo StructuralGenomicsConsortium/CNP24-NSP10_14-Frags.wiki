@@ -16,6 +16,7 @@ the protein suggested fragment:
 * The aromatic ring and fluoride group of fragment 9 has been removed as no interaction with the target protein has been found
 * The cyclopropyl group (from fragment 9) does not interact with the target protein. Hence this has been removed and replaced with NH2 group.
 
+
 (2) Fragment 15 and 18
 ![Screenshot 2024-02-12 at 7 51 01 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/1b3b9657-46cb-4625-b34c-029c2e900fcc)
 Observation:
@@ -29,6 +30,7 @@ Suggested molecule design :
 ![Screenshot 2024-02-12 at 7 51 35 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/945f7185-7228-4e17-b2ad-7a77680bc237)
 * This fragment has 1 hydrogen bond donors and 6 hydrogen bond acceptors. Has a molecular weight of 352.415 Da. The LogP is about 2.33. This follows the Lipinski rule of 5.
 * The chloride group and heterocyclic compound (containing sulfur and nitrogen) from Fragment 15 is removed as no interaction is found with the target protein.
+
 
 (3) Fragment 15 and 18
 ![Screenshot 2024-02-12 at 7 52 42 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/12c090dc-294a-4e2c-b4d2-8036f7adea8f)
@@ -46,6 +48,7 @@ Design 2 molecule has 1 hydrogen bond donors and 7 hydrogen bond acceptors. Has 
 * In both design 1 and 2, The*  fluoride group (from fragment 12) was removed and replaced with a carbonyl group and a methyl group as it did not interact with the target protein.
 * In design 2, the pyridine group was also removed and replaced with a methyl group as it has no interaction with the target protein.
 
+
 (4) Fragment 9 and 17
 ![Screenshot 2024-02-12 at 7 55 45 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/acbd2e76-185a-43dc-bcfa-9b729538a0a8)
 Observations:
@@ -58,6 +61,7 @@ Suggested molecule design :
 ![Screenshot 2024-02-12 at 7 56 26 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/abdee053-d73d-4f2d-8cb3-4f3b072d2bba)
 * This molecule has 1 hydrogen donors and 7 hydrogen acceptors. Has a molecular weight of 304.40 Da. The LogP is about 1.3. This follows the Lipinski rule of 5
 * The methyl group (of fragment 17) and the fluoroaromatic ring (of fragment 9) was removed as no interaction was found.
+
 
 (5) Fragment 10 and Fragment 11
 ![Screenshot 2024-02-12 at 7 59 02 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/685b802a-7fb1-4b36-ae73-105dfa6acf25)
@@ -75,6 +79,7 @@ Suggested molecule:
 * Fluoride group from fragment 10 was removed as it does not interact with the target protein 
 * Hydroxyl group (OH) was added at the end of the carbon chain (of fragment 11) to replicate the CH2-CH2-OH chain (of fragment 11) as it interacts with the target protein.
 
+
 (6) Fragment 10 and Fragment 15
 ![Screenshot 2024-02-12 at 8 01 11 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/4ddfcb12-7e71-4acf-a3d0-ccc07c55f47a)
 ![Screenshot 2024-02-12 at 8 00 47 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/8aa58404-3e0a-4eb3-b7bc-1a260c68bc65)
@@ -91,6 +96,7 @@ Suggested molecule design:
 * This molecule has 1 hydrogen bond donors and 6 hydrogen bond acceptors. Has a molecular weight of 356.47 Da. The LogP is about 0.12. This follows the Lipinski rule of 5.
 * The S-N group and aryl chloride from fragment 15 were both removed and replaced with a pyrrolidine group to replicate fragment 10.
 * The fluoride group from fragment 10 was removed as no interaction was found.
+
 
 (7) Fragment 17 and Fragment 4
 ![Screenshot 2024-02-12 at 8 02 58 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/c6a3530e-cf6b-4890-b34f-5c02e0f6cf03)
