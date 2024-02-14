@@ -29,7 +29,9 @@ protein
 with the target protein
 - There is no interaction between the chloride group (from fragment 15) with the target
 protein 
+
 Suggested molecule design :
+
 ![Screenshot 2024-02-12 at 7 51 35 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/945f7185-7228-4e17-b2ad-7a77680bc237)
 * This fragment has 1 hydrogen bond donors and 6 hydrogen bond acceptors. Has a molecular weight of 352.415 Da. The LogP is about 2.33. This follows the Lipinski rule of 5.
 * The chloride group and heterocyclic compound (containing sulfur and nitrogen) from Fragment 15 is removed as no interaction is found with the target protein.
