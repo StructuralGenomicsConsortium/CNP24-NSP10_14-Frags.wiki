@@ -10,6 +10,7 @@ protein
 - The methyl group of fragment 9 forms a weak hydrogen bond with the target protein
 - the fluoride group, aromatic ring and cyclohexane group showed no interaction with
 the protein 
+
 suggested fragment:
 ![Screenshot 2024-02-12 at 7 49 35 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/d747dc98-c5e3-41df-9140-8c02f68c09d3)
 * This fragment has 7 hydrogen bond donors and 8 hydrogen bond acceptors. Has a molecular weight of 279.30 Da. The LogP is -2.46 (this means that it is hydrophilic/ more soluble in water than in octanol). This follows the rule of 5, but does not follow the 3 of rule as the fragment has more than 3 hydrogen bond donors/ acceptors.
