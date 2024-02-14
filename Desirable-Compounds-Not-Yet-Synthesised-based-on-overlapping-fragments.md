@@ -12,6 +12,7 @@ protein
 the protein 
 
 suggested fragment:
+
 ![Screenshot 2024-02-12 at 7 49 35 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/d747dc98-c5e3-41df-9140-8c02f68c09d3)
 * This fragment has 7 hydrogen bond donors and 8 hydrogen bond acceptors. Has a molecular weight of 279.30 Da. The LogP is -2.46 (this means that it is hydrophilic/ more soluble in water than in octanol). This follows the rule of 5, but does not follow the 3 of rule as the fragment has more than 3 hydrogen bond donors/ acceptors.
 * Retain all the important interactions between the ligand and the target protein, this includes the NH2 group (as it acts as a H-bond donor) and the C=O group (as the oxygen act as a H- bond acceptor).
