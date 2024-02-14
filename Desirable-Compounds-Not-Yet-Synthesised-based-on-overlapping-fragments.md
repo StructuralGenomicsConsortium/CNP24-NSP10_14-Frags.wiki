@@ -45,7 +45,9 @@ amide group and another interaction is on the carbon of the pyrrolidine group.
 - Fragment 18 had 2 interactions with the target protein. One is with the oxygen of the
 amide group and another interaction is with the methyl group of the cyclic ether
 group. 
+
 Suggested molecule designs :
+
 ![Screenshot 2024-02-12 at 7 53 17 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/9d968c9c-a6a8-410e-a620-601729a96e21)
 ![Screenshot 2024-02-12 at 7 53 33 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/ad2c6c55-7bc9-43c1-bd0d-a2a7c9257e1c)
 Design 1 molecule has 1 hydrogen bond donors and 8 hydrogen acceptors. Has a molecular weight of about 389.45 Da. The LogP is about 0.59. This follows the Lipinski rule of 5.
