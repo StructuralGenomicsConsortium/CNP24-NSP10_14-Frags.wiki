@@ -50,6 +50,7 @@ Suggested molecule designs :
 
 ![Screenshot 2024-02-12 at 7 53 17 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/9d968c9c-a6a8-410e-a620-601729a96e21)
 ![Screenshot 2024-02-12 at 7 53 33 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/ad2c6c55-7bc9-43c1-bd0d-a2a7c9257e1c)
+
 Design 1 molecule has 1 hydrogen bond donors and 8 hydrogen acceptors. Has a molecular weight of about 389.45 Da. The LogP is about 0.59. This follows the Lipinski rule of 5.
 Design 2 molecule has 1 hydrogen bond donors and 7 hydrogen bond acceptors. Has a molecular weight of 352.43 Da. The LogP is about -0.5. This follows the Lipinski rule.
 * In both design 1 and 2, The*  fluoride group (from fragment 12) was removed and replaced with a carbonyl group and a methyl group as it did not interact with the target protein.
@@ -59,11 +60,9 @@ Design 2 molecule has 1 hydrogen bond donors and 7 hydrogen bond acceptors. Has 
 (4) Fragment 9 and 17
 ![Screenshot 2024-02-12 at 7 55 45 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/acbd2e76-185a-43dc-bcfa-9b729538a0a8)
 Observations:
-• The methyl of group (from fragment 9) forms a weak hydrogen bond with the target protein.
-The oxygen and nitrogen from the amide group (of fragment 9) also formed hydrogen bonds
-with the target protein.
-• Fragment 12 has 3 interactions with the protein. One is with the nitrogen of the imidazole
-group and another is with the methyl group of the tertiary amine.
+* The methyl of group (from fragment 9) forms a weak hydrogen bond with the target protein
+* The oxygen and nitrogen from the amide group (of fragment 9) also formed hydrogen bonds with the target protein
+* Fragment 12 has 3 interactions with the protein. One is with the nitrogen of the imidazole group and another is with the methyl group of the tertiary amine.
 
 Suggested molecule design :
 
@@ -102,7 +101,9 @@ protein
 - The fluoride group, sulphide group and chloride group has no interaction with the
 protein, hence these functional groups are not included in the design of the suggested
 molecule 
+
 Suggested molecule design:
+
 ![Screenshot 2024-02-12 at 8 01 56 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/bee33571-96a1-4c27-8c05-6157e75ca9b2)
 * This molecule has 1 hydrogen bond donors and 6 hydrogen bond acceptors. Has a molecular weight of 356.47 Da. The LogP is about 0.12. This follows the Lipinski rule of 5.
 * The S-N group and aryl chloride from fragment 15 were both removed and replaced with a pyrrolidine group to replicate fragment 10.
@@ -118,7 +119,9 @@ amide group and 2 interactions with the nitrogen of the amide group
 with the target protein. The nitrogen of the imidazole group also formed hydrogen
 bond with the target protein.
 - There’s no interaction with the aromatic ring or pyrimidine group
+
 suggested molecule design :
+
 ![Screenshot 2024-02-12 at 8 03 38 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/ac22696f-94d1-4773-8c2e-73b446e4e927)
 * This molecule has 6 hydrogen bond donors and 10 hydrogen bond acceptors. Has a molecular weight of 346.40 Da. The LogP is about -0.01 (this means that the suggested molecule is more soluble in water than octanol, it is hydrophilic). This follows the Lipinski rule of 5
 * The methyl group of fragment 4 was removed and replaced with an amine group.
