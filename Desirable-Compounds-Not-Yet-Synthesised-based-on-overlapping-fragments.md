@@ -64,7 +64,9 @@ The oxygen and nitrogen from the amide group (of fragment 9) also formed hydroge
 with the target protein.
 • Fragment 12 has 3 interactions with the protein. One is with the nitrogen of the imidazole
 group and another is with the methyl group of the tertiary amine.
+
 Suggested molecule design :
+
 ![Screenshot 2024-02-12 at 7 56 26 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/abdee053-d73d-4f2d-8cb3-4f3b072d2bba)
 * This molecule has 1 hydrogen donors and 7 hydrogen acceptors. Has a molecular weight of 304.40 Da. The LogP is about 1.3. This follows the Lipinski rule of 5
 * The methyl group (of fragment 17) and the fluoroaromatic ring (of fragment 9) was removed as no interaction was found.
@@ -80,7 +82,9 @@ protein.
 (OH) group forms 2 hydrogen bonds with the target protein.
 - The fluoride group of Fragment 10 and aromatic amine group of Fragment 11 has no
 interaction with the target protein 
+
 Suggested molecule:
+
 ![Screenshot 2024-02-12 at 7 59 28 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/42e9111c-3c53-4947-b219-50a2b8a62cea)
 * This fragment has 3 hydrogen bond donors and 6 hydrogen bond acceptors. Has a molecular weight of 307.39 Da. The LogP is about 0.32. This follows the Lipinski rule of 5
 * Fluoride group from fragment 10 was removed as it does not interact with the target protein 
