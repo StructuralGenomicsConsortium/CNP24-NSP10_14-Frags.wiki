@@ -18,15 +18,19 @@ The overlay of all the structures were observed as the following table showing t
 
 We observed that two fragments (6 and 12) were not overlapping with any other fragments.
 Fragment 6:
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/8a9625f0-17f4-4bed-b05e-1b9ab179214f)
 
 Fragment 12:
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/223aeabe-968e-4dbe-9891-3c4886d4f9fb)
 
 Also, one overlapping was observed between fragment 1 and 5:
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/d0e03720-b028-40cb-8b50-07aa39814be5)
 
 However all other fragments showed interesting overlapping with different fragments which will help us to design multiple compounds based fragment based on the binding interactions with the protein target:
+
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/28e12c0b-deb5-4115-8b98-893c401dc163)
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/f2bfe7f5-63fc-4024-ac59-bf8938d710e9)
 
