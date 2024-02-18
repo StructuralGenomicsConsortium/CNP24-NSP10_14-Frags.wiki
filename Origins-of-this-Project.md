@@ -1,3 +1,4 @@
+This project aims to develop potent inhibitors of NSP14/NSP10 for the treatment of (CoV-19), Targeting the NSP14 and NSP10 interacting interface with small molecules or peptides could be a smart strategy to obstruct replication processes of coronaviruses (CoVs).
 The project started from a fragment screening that carried out by Joe Newman (Oxford) vs Nsp10/14 which discovered some fragments bound at the interface between the proteins. This site, and idea, has been looked at previously (e.g. [here](https://pubs.rsc.org/en/content/articlelanding/2022/cb/d1cb00135c)).
 
 ![Fragments found by Jo Newmann](https://github.com/HadiaAmahli/CNP9-NSP10_14-Frags/assets/133207721/2a2bf4a8-e9d5-4db0-8b17-b7ea8d523f00)
