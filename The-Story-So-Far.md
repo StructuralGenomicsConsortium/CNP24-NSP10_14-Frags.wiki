@@ -2,12 +2,6 @@ Jo Newman shared the structure of 18 fragments  bound to the interface between N
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/7b181d45-0d99-49b6-8479-85532d3dc379) 
 
-Here is the three clusters of these fragments bound to the protein:
-
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/1af18ff7-b9ce-4c3e-bbbf-411083975917)
-
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/d9682cff-b2ae-4a60-b893-34184a75e3d3)
-
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/e510d380-c3ce-4bb8-8078-9cf55ec3738b)
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/f2ff9352-026a-4d6b-b843-eccee8138801)
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/3c943d41-f373-490c-9779-30df7569a5be)
