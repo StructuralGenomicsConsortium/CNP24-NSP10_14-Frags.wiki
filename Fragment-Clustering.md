@@ -1,7 +1,6 @@
-Our specific focus lies in investigating fragments that bind to the interface between NSP14 and NSP10. Currently, approximately 
-**18 fragments** are listed on Fragalysis, demonstrating binding at the interface site. We need to use these fragments to identify the most promising pockets and clusters then improve the fragments (improve binding affinity) by growing, merging or linking them.
+From the screen, [16 fragments are found to be at the Nsp10/14 interface](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/NSP14/tas/lb18145-1). We seek to use these to identify more potent binders by growing, merging or linking them.
 
-The images below show clusters of the 18 fragments bound to the NSP14 protein, at the interface between Nsp14 and Nsp10. There appear to be four distinct clusters which we are labelling A through D.
+There appear to be four distinct clusters which we are labelling A through D.
 
 In Cluster A, there is overlap between fragments 2 and 14. Cluster B contains fragments 4, 9, and 17. Cluster C has the largest pocket with significant overlapping of fragments 3, 8, 10, 11, 12, 15, and 16. Cluster D illustrates the overlapping between fragments 1 and 6. Fragments 5 and 7 do not exhibit any overlapping with other fragments and so will not be considered further.
 
