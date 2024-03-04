@@ -15,7 +15,7 @@
 
 [[What is Known]]
 
-[[Selected fragments by Fragalysis and Binding interactions ]]
+[[Fragment Clustering]]
 
 
 [[Desirable Compounds Not Yet Synthesised based on overlapping fragments]]
