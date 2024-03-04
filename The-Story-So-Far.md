@@ -1,4 +1,4 @@
-Jo Newman shared the structure of 18 fragments  bound to the interface between Nsp10 and 14 via Fraglysis. 
+Jo Newman shared the structure of 18 fragments  bound to the interface between Nsp10 and 14 via Fragalysis. 
 
 ![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/7b181d45-0d99-49b6-8479-85532d3dc379) 
 
