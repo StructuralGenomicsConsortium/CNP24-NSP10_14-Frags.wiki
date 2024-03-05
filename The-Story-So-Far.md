@@ -1,13 +1,7 @@
-Jo Newman shared the structure of 18 fragments  bound to the interface between Nsp10 and 14 via Fragalysis. 
+Joe Newman carried out the original screen of fragments vs Nsp10/14. Of interest to this project are the fragments that are clustered at the interface of the two proteins. These are available in [Fragalysis](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/NSP14/tas/lb18145-1). The relevant structures are these:
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/7b181d45-0d99-49b6-8479-85532d3dc379) 
+![Interface Fragments](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/4386101/f71d59d2-9aab-4bf2-80f8-b5dec903800a)
 
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/e510d380-c3ce-4bb8-8078-9cf55ec3738b)
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/f2ff9352-026a-4d6b-b843-eccee8138801)
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/3c943d41-f373-490c-9779-30df7569a5be)
+According to the [clustering](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/wiki/Fragment-Clustering), the pocket with most fragments bound is Cluster C (containing 3, 8, 10, 11, 12, 15, 16, 18), followed by adjacent Cluster B containing 4, 9 and 17.
 
-The overlay of all the structures were observed as the following table showing the overlapping between different fragments:
-
-![image](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/133207721/93838f75-1390-49e9-b308-e079bbaa780e)
-
-All the binding interactions of these fragments with the protein-protein interaction target were explained [here](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/wiki/Selected-fragments-by-Fraglysis-and-Binding-interactions) aiming to design some fragments based inhibitors, see our examples [here](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/wiki/Desirable-Compounds-Not-Yet-Synthesised-based-on-overlapping-fragments).
+We are now seeking suggestions for improved binders (commercially available, or trivial to synthesise), through growing, merging or linking of these fragments. The design can be via human intuition or more automated software-based methods.
