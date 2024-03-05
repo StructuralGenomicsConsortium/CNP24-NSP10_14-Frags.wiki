@@ -8,4 +8,4 @@ In Cluster A, there is overlap between fragments 2 and 14. Cluster B contains fr
 
 ![Screenshot 2024-02-12 at 8 09 34 PM](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/147885971/dd1a809a-5fe9-4af2-958c-4d880f7fbec4)
 
-(Note 3 of the 18 fragments are duplicates, but we're keeping separate numbers for them since they are in each case bound in different places)
+(Note 3 of the 18 fragments are duplicates, but we're keeping separate numbers for them (the codes on Fragalysis) since they are in each case bound in different places).
