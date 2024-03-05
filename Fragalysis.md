@@ -1,2 +1,1 @@
-You can read about Fragalysis [HERE](http://cimfr.csircentral.net/id/eprint/7) and use Fragalysis from 
-[HERE](https://fragalysis.diamond.ac.uk/viewer/react/landing)
+You can read about Fragalysis [here](http://cimfr.csircentral.net/id/eprint/7) and use it [here](https://fragalysis.diamond.ac.uk/viewer/react/landing). The specific link for this project is [here](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/NSP14/tas/lb18145-1).
