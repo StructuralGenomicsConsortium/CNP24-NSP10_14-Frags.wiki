@@ -1,4 +1,4 @@
-Joe Newman carried out the original screen of fragments vs Nsp10/14. Of interest to this project are the fragments that are clustered at the interface of the two proteins. These are available in [Fragalysis](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/NSP14/tas/lb18145-1). The relevant structures are these:
+[Joe Newman](https://doi.org/10.1101/2022.03.11.483836) carried out the original screen of fragments vs Nsp10/14. Of interest to this project are the fragments that are clustered at the interface of the two proteins. These are available in [Fragalysis](https://fragalysis.diamond.ac.uk/viewer/react/preview/target/NSP14/tas/lb18145-1). The relevant structures are these:
 
 ![Interface Fragments](https://github.com/StructuralGenomicsConsortium/CNP24-NSP10_14-Frags/assets/4386101/f71d59d2-9aab-4bf2-80f8-b5dec903800a)
 
